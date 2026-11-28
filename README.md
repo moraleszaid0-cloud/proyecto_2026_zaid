@@ -33,7 +33,7 @@ El objetivo es desarrollar un sistema informático que permita registrar ventas,
 Scrum.
 
 ## Enlaces
-- Trello: Pendiente de crear.
+- https://trello.com/b/gW1wR5Of/scrum-muebleria-morales-zaid
 - Acta de constitución: docs/acta_constitucion.md
 
 ## Tecnologías
